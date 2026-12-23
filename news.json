@@ -1,6 +1,66 @@
 {
- "updated": "22 Dec 2026",
+ "updated": "23 Dec 2026",
  "items": [
+  {
+   "d": "22 Dec 2026",
+   "src": "Business Today / Ministry of Finance",
+   "url": "https://www.businesstoday.in/industry/banks/story/after-bank-of-maharashtra-cyber-attack-finance-ministry-works-with-rbi-and-iba-to-strengthen-safeguards-575084-2026-12-22",
+   "en": {
+    "h": "Finance Ministry, RBI and IBA step up bank cyber safety after recent attacks",
+    "s": "Government sources say the Finance Ministry is working with the RBI and the Indian Banks' Association on cyber readiness across banks, after incidents such as the Bank of Maharashtra fraud. Plans include regular inspections, cyber drills and public awareness drives.",
+    "why": "Expect more security checks and alerts from your bank; keep SMS alerts on and never share an OTP or PIN with anyone."
+   },
+   "hi": {
+    "h": "हाल के साइबर हमलों के बाद वित्त मंत्रालय, RBI और IBA बैंकों की साइबर सुरक्षा कड़ी करेंगे",
+    "s": "सरकारी सूत्रों के मुताबिक़, बैंक ऑफ़ महाराष्ट्र जैसी घटनाओं के बाद वित्त मंत्रालय RBI और इंडियन बैंक्स एसोसिएशन के साथ मिलकर बैंकों की साइबर तैयारी पर काम कर रहा है। योजना में नियमित जाँच, साइबर ड्रिल और जागरूकता अभियान शामिल हैं।",
+    "why": "बैंक की तरफ़ से ज़्यादा सुरक्षा जाँच और अलर्ट आ सकते हैं; SMS अलर्ट चालू रखें और OTP या PIN किसी को न बताएँ।"
+   }
+  },
+  {
+   "d": "22 Dec 2026",
+   "src": "GoodReturns / Free Press Journal",
+   "url": "https://www.freepressjournal.in/business/december-2026-bank-holidays-check-state-wise-closures-the-three-day-christmas-break",
+   "en": {
+    "h": "Banks shut 25–27 Dec across India; finish branch work by 24 Dec",
+    "s": "Bank branches close for Christmas on 25 December, the fourth Saturday on 26 December and Sunday on 27 December. Some states get extra days off, such as 24 December in Meghalaya, Mizoram and Nagaland and 28 December in Punjab.",
+    "why": "Deposit cheques and finish cash or locker work by 24 December; UPI, net banking and ATMs keep working during the break."
+   },
+   "hi": {
+    "h": "25 से 27 दिसंबर तक देशभर में बैंक बंद; ब्रांच का काम 24 दिसंबर तक निपटाएँ",
+    "s": "25 दिसंबर को क्रिसमस, 26 को चौथा शनिवार और 27 को रविवार होने से बैंक शाखाएँ बंद रहेंगी। कुछ राज्यों में और छुट्टी है, जैसे मेघालय, मिज़ोरम और नागालैंड में 24 दिसंबर और पंजाब में 28 दिसंबर।",
+    "why": "चेक जमा करना, नकद या लॉकर का काम 24 दिसंबर तक कर लें; छुट्टियों में UPI, नेट बैंकिंग और ATM चलते रहेंगे।"
+   }
+  },
+  {
+   "d": "21 Dec 2026",
+   "src": "Business Standard",
+   "url": "https://www.business-standard.com/amp/india-news/govt-eyes-banking-corporate-reforms-in-parliament-winter-session-126122100148_1.html",
+   "en": {
+    "h": "Winter session: government plans a bill to change how PSU banks are run",
+    "s": "Parliament's short winter session runs from 21 to 30 December. One key proposal would bring governance of state-owned banks like SBI closer to global standards, giving them more operating freedom and easier access to capital and technology.",
+    "why": "Nothing changes for your PSU bank account now, but the law could shape how these banks are managed and how fast they modernise."
+   },
+   "hi": {
+    "h": "शीतकालीन सत्र: सरकारी बैंकों के कामकाज के नियम बदलने वाला बिल लाने की तैयारी",
+    "s": "संसद का छोटा शीतकालीन सत्र 21 से 30 दिसंबर तक चलेगा। एक अहम प्रस्ताव SBI जैसे सरकारी बैंकों के प्रबंधन को वैश्विक मानकों के क़रीब लाने का है, जिससे उन्हें काम करने की ज़्यादा आज़ादी और पूँजी व तकनीक तक आसान पहुँच मिले।",
+    "why": "अभी आपके सरकारी बैंक खाते पर कोई असर नहीं, पर यह क़ानून तय कर सकता है कि ये बैंक कैसे चलें और कितनी तेज़ी से आधुनिक बनें।"
+   }
+  },
+  {
+   "d": "20 Dec 2026",
+   "src": "PTI / ThePrint",
+   "url": "https://theprint.in/economy/bank-of-maharashtra-restores-rs-90-crore-to-rural-development-dept-bcci-siphoned-off-in-cyber-fraud/3131995/",
+   "en": {
+    "h": "Bank of Maharashtra cyber fraud: Rs 92.5 crore stolen, bank restores victims' money",
+    "s": "Hackers moved about Rs 92.5 crore from corporate accounts between 14 and 17 December by tampering with the bank's OTP and approval systems. The bank re-credited Rs 86.14 crore to a Maharashtra road scheme account and Rs 3.92 crore to BCCI, and Pune police are tracing the money.",
+    "why": "Police say ordinary account holders were not hit; an SMS alert is what exposed the fraud, so keep alerts on and report any unknown debit at once."
+   },
+   "hi": {
+    "h": "बैंक ऑफ़ महाराष्ट्र साइबर फ़्रॉड: 92.5 करोड़ रुपये उड़े, बैंक ने पीड़ितों का पैसा लौटाया",
+    "s": "हैकरों ने 14 से 17 दिसंबर के बीच बैंक के OTP और मंज़ूरी सिस्टम में छेड़छाड़ करके कॉरपोरेट खातों से क़रीब 92.5 करोड़ रुपये निकाले। बैंक ने महाराष्ट्र की सड़क योजना के खाते में 86.14 करोड़ और BCCI के खाते में 3.92 करोड़ रुपये वापस जमा किए; पुणे पुलिस पैसे का पता लगा रही है।",
+    "why": "पुलिस के अनुसार आम खाताधारकों पर असर नहीं पड़ा; एक SMS अलर्ट से ही धोखाधड़ी पकड़ी गई, इसलिए अलर्ट चालू रखें और अनजान डेबिट दिखे तो तुरंत बैंक को बताएँ।"
+   }
+  },
   {
    "d": "18 Dec 2026",
    "src": "RBI MPC minutes / Outlook Money",
@@ -18,77 +78,17 @@
   },
   {
    "d": "15 Dec 2026",
-   "src": "RBI",
-   "url": "https://knnindia.co.in/news/newsdetails/sectors/rbi-overhauls-business-correspondent-framework-introduces-two-operating-models-from-april-2027",
+   "src": "SBI / Upstox",
+   "url": "https://upstox.com/news/personal-finance/loans-and-credit/sbi-mclr-hike-from-today-15-december-higher-emis-ahead-for-home-loan-borrowers-check-revised-lending-rates/article-205077/",
    "en": {
-    "h": "RBI rewrites rules for Business Correspondents (bank mitras) from 1 April 2027",
-    "s": "Banks must run their BC network as either BC-Banking Outlets or BC-Banking Touchpoints. Individual BCs get a fixed plus variable pay, the separate Business Facilitator category ends, and BCs can no longer take on a bank's credit risk through guarantees.",
-    "why": "If you bank through a bank mitra or CSP in your village, services continue. The changes aim at better-paid, more accountable agents."
+    "h": "SBI raises MCLR by up to 0.15%; one-year rate now 8.95%",
+    "s": "From 15 December, SBI lifted its MCLR across all tenures by 0.05% to 0.15%, taking the one-year rate from 8.85% to 8.95%. It also raised some FD rates by up to 0.30% the same day.",
+    "why": "If your SBI home or car loan is linked to MCLR, your rate will go up at the next reset date; savers can lock in the higher FD rates."
    },
    "hi": {
-    "h": "RBI ने बिज़नेस करेस्पॉन्डेंट (बैंक मित्र) के नियम बदले, 1 अप्रैल 2027 से लागू",
-    "s": "बैंकों को अपना BC नेटवर्क दो रूपों में चलाना होगा: BC-बैंकिंग आउटलेट या BC-बैंकिंग टचपॉइंट। व्यक्तिगत BC को तय और परिवर्तनशील दोनों तरह का भुगतान मिलेगा, अलग 'बिज़नेस फ़ैसिलिटेटर' श्रेणी ख़त्म होगी, और BC गारंटी देकर बैंक का कर्ज़ जोखिम नहीं उठा सकेंगे।",
-    "why": "गाँव में बैंक मित्र या CSP से काम करते हैं तो सेवाएँ चलती रहेंगी। मक़सद है एजेंटों को बेहतर भुगतान और ज़्यादा जवाबदेही।"
-   }
-  },
-  {
-   "d": "7–10 Dec 2026",
-   "src": "Upstox / Angel One",
-   "url": "https://upstox.com/news/personal-finance/investing/fixed-deposit-interest-rates-december-2026-6-banks-hike-fd-rates-after-rbi-s-repo-rate-increase-full-list/article-204694/",
-   "en": {
-    "h": "Banks start passing on the hike: FD rates up, Bank of Maharashtra by up to 1.25%",
-    "s": "ICICI Bank, Canara Bank, Federal Bank, South Indian Bank, UCO Bank and Indian Overseas Bank raised FD rates between 7 and 10 December. Bank of Maharashtra raised its 5-year FD from 5% to 6.25%.",
-    "why": "Before renewing an FD, check the new card – the same bank may now pay more for a different tenure."
-   },
-   "hi": {
-    "h": "बैंकों ने बढ़ोतरी आगे बढ़ाई: FD दरें ऊपर, बैंक ऑफ़ महाराष्ट्र ने 1.25% तक बढ़ाईं",
-    "s": "ICICI बैंक, केनरा बैंक, फ़ेडरल बैंक, साउथ इंडियन बैंक, UCO बैंक और इंडियन ओवरसीज़ बैंक ने 7 से 10 दिसंबर के बीच FD दरें बढ़ाईं। बैंक ऑफ़ महाराष्ट्र ने 5 साल की FD 5% से 6.25% कर दी।",
-    "why": "FD रिन्यू करने से पहले नई दर सूची देखें – उसी बैंक में दूसरी अवधि पर अब ज़्यादा मिल सकता है।"
-   }
-  },
-  {
-   "d": "4 Dec 2026",
-   "src": "RBI",
-   "url": "https://www.rbi.org.in/scripts/FS_PressRelease.aspx?prid=64116",
-   "en": {
-    "h": "RBI raises repo rate by 0.50% to 6.00%",
-    "s": "Second hike in a row (5.50% since 7 October). SDF is now 5.75%, MSF and Bank Rate 6.25%; stance stays 'calibrated tightening'. RBI sees inflation near 6% for three quarters and GDP growth of 7.5% in 2026-27.",
-    "why": "Repo-linked home and personal loan EMIs will rise when your bank resets the rate. Deposit rates are going up too."
-   },
-   "hi": {
-    "h": "RBI ने रेपो रेट 0.50% बढ़ाकर 6.00% किया",
-    "s": "लगातार दूसरी बढ़ोतरी (7 अक्टूबर से 5.50% था)। SDF अब 5.75%, MSF और बैंक रेट 6.25%; रुख़ 'कैलिब्रेटेड टाइटनिंग' ही है। RBI को तीन तिमाही महँगाई 6% के आसपास और 2026-27 में GDP वृद्धि 7.5% दिखती है।",
-    "why": "रेपो से जुड़े होम और पर्सनल लोन की EMI बैंक के रीसेट पर बढ़ेगी। जमा दरें भी बढ़ रही हैं।"
-   }
-  },
-  {
-   "d": "4 Dec 2026",
-   "src": "PTI / Siasat",
-   "url": "https://www.siasat.com/many-banks-raise-lending-rates-after-rbis-50-bps-hike-3593615/",
-   "en": {
-    "h": "Bank of Baroda, Bank of India and Indian Bank raise lending rates the same day",
-    "s": "Within hours of the policy, these banks raised their repo-linked lending rates, making new and floating-rate loans costlier.",
-    "why": "Check your loan statement next month. If the EMI stays the same, your tenure has probably been extended instead – ask your bank which one they changed."
-   },
-   "hi": {
-    "h": "बैंक ऑफ़ बड़ौदा, बैंक ऑफ़ इंडिया और इंडियन बैंक ने उसी दिन लोन दरें बढ़ाईं",
-    "s": "नीति के कुछ घंटों में इन बैंकों ने रेपो से जुड़ी लोन दरें बढ़ा दीं, जिससे नए और फ़्लोटिंग रेट लोन महँगे हुए।",
-    "why": "अगले महीने लोन स्टेटमेंट देखें। EMI वही है तो शायद अवधि बढ़ा दी गई है – बैंक से पूछें कि क्या बदला।"
-   }
-  },
-  {
-   "d": "2–3 Dec 2026",
-   "src": "Ministry of Finance / PSU Watch",
-   "url": "https://www.psuwatch.com/banking-for-viksit-bharat-panel-holds-consultations-with-rbi-banks-and-financial-institutions/",
-   "en": {
-    "h": "'Banking for Viksit Bharat' committee consults banks, RBI and fintechs",
-    "s": "The government's high-level committee, chaired by former CVC Suresh N. Patel, held two days of consultations in Mumbai on ease of banking, technology and the credit needs of the economy, with more rounds planned.",
-    "why": "Its recommendations could reshape rules for PSU, regional rural and co-operative banks over the next few years."
-   },
-   "hi": {
-    "h": "'विकसित भारत के लिए बैंकिंग' समिति ने बैंकों, RBI और फ़िनटेक से सुझाव लिए",
-    "s": "पूर्व CVC सुरेश एन. पटेल की अध्यक्षता वाली सरकारी उच्च-स्तरीय समिति ने मुंबई में दो दिन बैंकिंग की आसानी, तकनीक और अर्थव्यवस्था की कर्ज़ ज़रूरतों पर चर्चा की; आगे और बैठकें होंगी।",
-    "why": "इसकी सिफ़ारिशें अगले कुछ सालों में सरकारी, ग्रामीण और सहकारी बैंकों के नियम बदल सकती हैं।"
+    "h": "SBI ने MCLR 0.15% तक बढ़ाया; एक साल की दर अब 8.95%",
+    "s": "15 दिसंबर से SBI ने सभी अवधियों का MCLR 0.05% से 0.15% तक बढ़ा दिया, जिससे एक साल की दर 8.85% से 8.95% हो गई। उसी दिन बैंक ने कुछ FD दरें भी 0.30% तक बढ़ाईं।",
+    "why": "आपका SBI होम या कार लोन MCLR से जुड़ा है तो अगली रीसेट तारीख़ पर ब्याज बढ़ेगा; बचत करने वाले ऊँची FD दरें अभी लॉक कर सकते हैं।"
    }
   }
  ]
