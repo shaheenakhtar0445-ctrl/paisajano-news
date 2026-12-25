@@ -1,6 +1,51 @@
 {
- "updated": "24 Dec 2026",
+ "updated": "25 Dec 2026",
  "items": [
+  {
+   "d": "24 Dec 2026",
+   "src": "Bank of India filing / ANI / Daily Pioneer",
+   "url": "https://dailypioneer.com/technology/bank-of-india-halts-digital-fund-transfers-after-suspected-customer-credential-breach",
+   "en": {
+    "h": "Bank of India pauses online fund transfers after a suspected cyber breach",
+    "s": "Bank of India has stopped fund transfers and the adding of new beneficiaries on its retail internet banking, mobile banking and corporate internet banking as a precaution. It suspects login details of a few customers were compromised and says a detailed check is under way.",
+    "why": "If you bank with Bank of India, use other channels for urgent payments for now, check your recent transactions and change your passwords once services return."
+   },
+   "hi": {
+    "h": "संदिग्ध साइबर सेंधमारी के बाद बैंक ऑफ़ इंडिया ने ऑनलाइन फ़ंड ट्रांसफ़र रोके",
+    "s": "बैंक ऑफ़ इंडिया ने एहतियात के तौर पर रिटेल इंटरनेट बैंकिंग, मोबाइल बैंकिंग और कॉर्पोरेट इंटरनेट बैंकिंग पर फ़ंड ट्रांसफ़र और नए लाभार्थी जोड़ने की सुविधा बंद कर दी है। बैंक को शक है कि कुछ ग्राहकों की लॉगिन जानकारी लीक हुई है और पूरी जाँच चल रही है।",
+    "why": "अगर आपका खाता बैंक ऑफ़ इंडिया में है, तो ज़रूरी भुगतान के लिए फ़िलहाल दूसरा तरीक़ा अपनाएँ, हाल के लेन-देन जाँचें और सेवा शुरू होने पर पासवर्ड बदल लें।"
+   }
+  },
+  {
+   "d": "24 Dec 2026",
+   "src": "Business Today / Lok Sabha",
+   "url": "https://businesstoday.in/industry/banks/story/fm-introduces-banking-corporate-governance-reforms-bill-in-lok-sabha-referred-to-standing-committee-575611-2026-12-24",
+   "en": {
+    "h": "PSU bank governance bill tabled in Lok Sabha; foreign investment cap to rise to 49%",
+    "s": "Finance Minister Nirmala Sitharaman introduced the Banking Corporate Governance Reforms Bill, 2026, which has been sent to Parliament's Standing Committee on Finance. It would lift the foreign investment limit in public sector banks from 20% to 49% and change how their boards are formed, including at least one woman independent director.",
+    "why": "Your deposits and loans with SBI and other government banks are not affected; this is still a bill and may change after the committee review."
+   },
+   "hi": {
+    "h": "सरकारी बैंकों के प्रबंधन से जुड़ा बिल लोकसभा में पेश; विदेशी निवेश सीमा 49% होगी",
+    "s": "वित्त मंत्री निर्मला सीतारमण ने बैंकिंग कॉर्पोरेट गवर्नेंस रिफ़ॉर्म्स बिल, 2026 पेश किया, जिसे वित्त संबंधी स्थायी समिति को भेज दिया गया है। इसमें सरकारी बैंकों में विदेशी निवेश की सीमा 20% से बढ़ाकर 49% करने और बोर्ड के गठन में बदलाव का प्रस्ताव है, जिसमें कम से कम एक महिला स्वतंत्र निदेशक ज़रूरी होगी।",
+    "why": "SBI और दूसरे सरकारी बैंकों में आपकी जमा और लोन पर कोई असर नहीं; यह अभी बिल है और समिति की समीक्षा के बाद बदल भी सकता है।"
+   }
+  },
+  {
+   "d": "24 Dec 2026",
+   "src": "Business Standard / Ministry of Finance",
+   "url": "https://www.business-standard.com/finance/personal-finance/upi-fraud-losses-rising-common-upi-scams-prevention-rbi-rules-compensation-126122401351_1.html",
+   "en": {
+    "h": "UPI fraud losses hit Rs 1,701 crore in eight months, more than all of last year",
+    "s": "Finance Ministry figures given in the Lok Sabha show UPI fraud losses of Rs 1,701 crore from April to November 2026, above the Rs 1,300 crore lost in the whole of 2025-26. Fake QR codes, fake KYC or refund apps, screen-sharing tricks and fake customer-care numbers are among the common scams.",
+    "why": "You never need to enter your UPI PIN or an OTP to receive money; if you are cheated, call 1930 and your bank at once."
+   },
+   "hi": {
+    "h": "UPI फ़्रॉड में आठ महीने में 1,701 करोड़ रुपये का नुकसान, पूरे पिछले साल से ज़्यादा",
+    "s": "लोकसभा में दिए गए वित्त मंत्रालय के आँकड़ों के मुताबिक़ अप्रैल से नवंबर 2026 तक UPI फ़्रॉड में 1,701 करोड़ रुपये गए, जबकि पूरे 2025-26 में यह नुकसान 1,300 करोड़ रुपये था। नक़ली QR कोड, फ़र्ज़ी KYC या रिफ़ंड ऐप, स्क्रीन शेयरिंग और नक़ली कस्टमर केयर नंबर आम तरीक़े हैं।",
+    "why": "पैसा पाने के लिए कभी UPI PIN या OTP डालने की ज़रूरत नहीं होती; ठगी हो जाए तो तुरंत 1930 और अपने बैंक को फ़ोन करें।"
+   }
+  },
   {
    "d": "23 Dec 2026",
    "src": "RBI / Business Today",
@@ -14,21 +59,6 @@
     "h": "1 जनवरी से डिजिटल फ़्रॉड पीड़ितों को RBI के नए नियम से 25,000 रुपये तक वापस मिल सकेंगे",
     "s": "RBI के ग्राहक देनदारी के नए नियम 1 जनवरी 2027 से लागू होंगे। डिजिटल बैंकिंग फ़्रॉड में 50,000 रुपये तक गँवाने वाले व्यक्ति को शुद्ध नुकसान का 85% या 25,000 रुपये, जो भी कम हो, जीवन में एक बार मिल सकता है, बशर्ते वह पाँच दिन के अंदर बैंक और 1930 या साइबर क्राइम पोर्टल पर शिकायत करे।",
     "why": "अगर बिना आपकी मर्ज़ी के खाते से पैसा कटे, तो तुरंत बैंक को बताएँ और 1930 पर कॉल करें; पाँच दिन से ज़्यादा देर करने पर रिफ़ंड का हक़ जा सकता है।"
-   }
-  },
-  {
-   "d": "22 Dec 2026",
-   "src": "Ministry of Finance (Rajya Sabha) / Business Today",
-   "url": "https://www.businesstoday.in/latest/corporate/story/bank-loan-write-offs-fall-38-5-in-two-years-recoveries-rise-14-8-what-psu-bank-data-reveals-575404-2026-12-23",
-   "en": {
-    "h": "PSU banks wrote off far fewer bad loans in FY26, and recovered more",
-    "s": "Finance Ministry data given in the Rajya Sabha on 22 December shows 12 public sector banks wrote off Rs 70,528 crore in 2025-26, down from Rs 1,14,622 crore two years earlier. Recoveries from written-off loans rose to Rs 42,889 crore.",
-    "why": "Cleaner books make government banks sturdier; and remember, a write-off does not cancel a loan, so borrowers still have to repay."
-   },
-   "hi": {
-    "h": "सरकारी बैंकों ने FY26 में काफ़ी कम कर्ज़ बट्टे खाते में डाले, वसूली बढ़ी",
-    "s": "22 दिसंबर को राज्यसभा में दिए गए वित्त मंत्रालय के आँकड़ों के मुताबिक़ 12 सरकारी बैंकों ने 2025-26 में 70,528 करोड़ रुपये के कर्ज़ बट्टे खाते में डाले, जो दो साल पहले 1,14,622 करोड़ रुपये थे। ऐसे कर्ज़ों से वसूली बढ़कर 42,889 करोड़ रुपये हो गई।",
-    "why": "मज़बूत बही-खाते से सरकारी बैंक ज़्यादा सुरक्षित बनते हैं; ध्यान रहे, बट्टे खाते में डालने से कर्ज़ माफ़ नहीं होता, उसे चुकाना ही पड़ता है।"
    }
   },
   {
@@ -47,21 +77,6 @@
    }
   },
   {
-   "d": "22 Dec 2026",
-   "src": "GoodReturns / Free Press Journal",
-   "url": "https://www.freepressjournal.in/business/december-2026-bank-holidays-check-state-wise-closures-the-three-day-christmas-break",
-   "en": {
-    "h": "Banks shut 25–27 Dec across India; finish branch work by 24 Dec",
-    "s": "Bank branches close for Christmas on 25 December, the fourth Saturday on 26 December and Sunday on 27 December. Some states get extra days off, such as 24 December in Meghalaya, Mizoram and Nagaland and 28 December in Punjab.",
-    "why": "Deposit cheques and finish cash or locker work by 24 December; UPI, net banking and ATMs keep working during the break."
-   },
-   "hi": {
-    "h": "25 से 27 दिसंबर तक देशभर में बैंक बंद; ब्रांच का काम 24 दिसंबर तक निपटाएँ",
-    "s": "25 दिसंबर को क्रिसमस, 26 को चौथा शनिवार और 27 को रविवार होने से बैंक शाखाएँ बंद रहेंगी। कुछ राज्यों में और छुट्टी है, जैसे मेघालय, मिज़ोरम और नागालैंड में 24 दिसंबर और पंजाब में 28 दिसंबर।",
-    "why": "चेक जमा करना, नकद या लॉकर का काम 24 दिसंबर तक कर लें; छुट्टियों में UPI, नेट बैंकिंग और ATM चलते रहेंगे।"
-   }
-  },
-  {
    "d": "21 Dec 2026",
    "src": "Union Bank of India / Free Press Journal",
    "url": "https://www.freepressjournal.in/business/union-bank-of-india-hikes-mclr-by-up-to-10-bps-will-borrowers-face-a-bigger-emi-burden",
@@ -74,21 +89,6 @@
     "h": "यूनियन बैंक ऑफ़ इंडिया ने MCLR 0.10% तक बढ़ाया; एक साल की दर अब 9%",
     "s": "21 दिसंबर से यूनियन बैंक ने ओवरनाइट से एक साल तक की अवधि का MCLR 0.10% और एक महीने, दो साल व तीन साल का MCLR 0.05% बढ़ाया। एक साल का MCLR 8.90% से बढ़कर 9.00% हो गया है और दरें अब 8% से 9.10% के बीच हैं।",
     "why": "MCLR से जुड़े यूनियन बैंक लोन वालों को अगली रीसेट तारीख़ के बाद थोड़ा ज़्यादा ब्याज देना होगा; अपनी ब्रांच से रीसेट तारीख़ पूछ लें।"
-   }
-  },
-  {
-   "d": "21 Dec 2026",
-   "src": "Business Standard",
-   "url": "https://www.business-standard.com/amp/india-news/govt-eyes-banking-corporate-reforms-in-parliament-winter-session-126122100148_1.html",
-   "en": {
-    "h": "Winter session: government plans a bill to change how PSU banks are run",
-    "s": "Parliament's short winter session runs from 21 to 30 December. One key proposal would bring governance of state-owned banks like SBI closer to global standards, giving them more operating freedom and easier access to capital and technology.",
-    "why": "Nothing changes for your PSU bank account now, but the law could shape how these banks are managed and how fast they modernise."
-   },
-   "hi": {
-    "h": "शीतकालीन सत्र: सरकारी बैंकों के कामकाज के नियम बदलने वाला बिल लाने की तैयारी",
-    "s": "संसद का छोटा शीतकालीन सत्र 21 से 30 दिसंबर तक चलेगा। एक अहम प्रस्ताव SBI जैसे सरकारी बैंकों के प्रबंधन को वैश्विक मानकों के क़रीब लाने का है, जिससे उन्हें काम करने की ज़्यादा आज़ादी और पूँजी व तकनीक तक आसान पहुँच मिले।",
-    "why": "अभी आपके सरकारी बैंक खाते पर कोई असर नहीं, पर यह क़ानून तय कर सकता है कि ये बैंक कैसे चलें और कितनी तेज़ी से आधुनिक बनें।"
    }
   }
  ]
