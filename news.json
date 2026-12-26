@@ -1,6 +1,36 @@
 {
- "updated": "25 Dec 2026",
+ "updated": "26 Dec 2026",
  "items": [
+  {
+   "d": "25 Dec 2026",
+   "src": "Sunday Guardian / RBI holiday list",
+   "url": "https://sundayguardianlive.com/business/bank-holiday-today-are-banks-open-or-closed-on-december-25-for-christmas-2026-check-rbi-update-three-consecutive-day-bank-closure-atm-upi-online-banking-services-state-wise-holiday-list-340600/",
+   "en": {
+    "h": "Bank branches shut till Sunday; they reopen on Monday, 28 December",
+    "s": "Banks closed for Christmas on 25 December and stay shut on 26 December (fourth Saturday) and 27 December (Sunday). UPI, mobile and net banking, NEFT and RTGS keep working, and ATMs stay open, but cheques may take longer to clear.",
+    "why": "Use UPI or net banking for urgent payments this weekend and plan any branch work or cheque deposit for Monday or later."
+   },
+   "hi": {
+    "h": "बैंक शाखाएँ रविवार तक बंद; सोमवार, 28 दिसंबर को खुलेंगी",
+    "s": "25 दिसंबर को क्रिसमस की छुट्टी के बाद 26 दिसंबर (चौथा शनिवार) और 27 दिसंबर (रविवार) को भी बैंक बंद हैं। UPI, मोबाइल और नेट बैंकिंग, NEFT और RTGS चालू रहेंगे और ATM भी खुले रहेंगे, लेकिन चेक क्लियर होने में देर लग सकती है।",
+    "why": "इस वीकेंड ज़रूरी भुगतान के लिए UPI या नेट बैंकिंग इस्तेमाल करें और ब्रांच का काम या चेक जमा करना सोमवार या उसके बाद रखें।"
+   }
+  },
+  {
+   "d": "24 Dec 2026",
+   "src": "CSB Bank filing / Business Standard",
+   "url": "https://www.business-standard.com/industry/banking/csb-bank-detects-unauthorised-transactions-in-suspected-cyber-incident-126122401112_1.html",
+   "en": {
+    "h": "CSB Bank finds unauthorised transactions in some accounts after a suspected cyber attack",
+    "s": "Kerala-based CSB Bank told the stock exchanges it spotted unauthorised transactions in some customer accounts and briefly paused certain digital services as a precaution. Those services are now back, but the bank has not said how many customers or how much money were involved.",
+    "why": "If you bank with CSB, check your recent statement and report any debit you do not recognise to the bank and to 1930 right away."
+   },
+   "hi": {
+    "h": "संदिग्ध साइबर हमले के बाद CSB बैंक के कुछ खातों में बिना अनुमति लेन-देन मिले",
+    "s": "केरल के CSB बैंक ने स्टॉक एक्सचेंज को बताया कि कुछ ग्राहकों के खातों में बिना अनुमति लेन-देन पकड़े गए और एहतियात के तौर पर कुछ डिजिटल सेवाएँ थोड़ी देर के लिए रोकी गईं। ये सेवाएँ अब फिर शुरू हो गई हैं, पर बैंक ने यह नहीं बताया कि कितने ग्राहक या कितनी रकम प्रभावित हुई।",
+    "why": "अगर आपका खाता CSB बैंक में है, तो हाल का स्टेटमेंट जाँचें और कोई अनजान कटौती दिखे तो तुरंत बैंक और 1930 पर शिकायत करें।"
+   }
+  },
   {
    "d": "24 Dec 2026",
    "src": "Bank of India filing / ANI / Daily Pioneer",
@@ -59,36 +89,6 @@
     "h": "1 जनवरी से डिजिटल फ़्रॉड पीड़ितों को RBI के नए नियम से 25,000 रुपये तक वापस मिल सकेंगे",
     "s": "RBI के ग्राहक देनदारी के नए नियम 1 जनवरी 2027 से लागू होंगे। डिजिटल बैंकिंग फ़्रॉड में 50,000 रुपये तक गँवाने वाले व्यक्ति को शुद्ध नुकसान का 85% या 25,000 रुपये, जो भी कम हो, जीवन में एक बार मिल सकता है, बशर्ते वह पाँच दिन के अंदर बैंक और 1930 या साइबर क्राइम पोर्टल पर शिकायत करे।",
     "why": "अगर बिना आपकी मर्ज़ी के खाते से पैसा कटे, तो तुरंत बैंक को बताएँ और 1930 पर कॉल करें; पाँच दिन से ज़्यादा देर करने पर रिफ़ंड का हक़ जा सकता है।"
-   }
-  },
-  {
-   "d": "22 Dec 2026",
-   "src": "Business Today / Ministry of Finance",
-   "url": "https://www.businesstoday.in/industry/banks/story/after-bank-of-maharashtra-cyber-attack-finance-ministry-works-with-rbi-and-iba-to-strengthen-safeguards-575084-2026-12-22",
-   "en": {
-    "h": "Finance Ministry, RBI and IBA step up bank cyber safety after recent attacks",
-    "s": "Government sources say the Finance Ministry is working with the RBI and the Indian Banks' Association on cyber readiness across banks, after incidents such as the Bank of Maharashtra fraud. Plans include regular inspections, cyber drills and public awareness drives.",
-    "why": "Expect more security checks and alerts from your bank; keep SMS alerts on and never share an OTP or PIN with anyone."
-   },
-   "hi": {
-    "h": "हाल के साइबर हमलों के बाद वित्त मंत्रालय, RBI और IBA बैंकों की साइबर सुरक्षा कड़ी करेंगे",
-    "s": "सरकारी सूत्रों के मुताबिक़, बैंक ऑफ़ महाराष्ट्र जैसी घटनाओं के बाद वित्त मंत्रालय RBI और इंडियन बैंक्स एसोसिएशन के साथ मिलकर बैंकों की साइबर तैयारी पर काम कर रहा है। योजना में नियमित जाँच, साइबर ड्रिल और जागरूकता अभियान शामिल हैं।",
-    "why": "बैंक की तरफ़ से ज़्यादा सुरक्षा जाँच और अलर्ट आ सकते हैं; SMS अलर्ट चालू रखें और OTP या PIN किसी को न बताएँ।"
-   }
-  },
-  {
-   "d": "21 Dec 2026",
-   "src": "Union Bank of India / Free Press Journal",
-   "url": "https://www.freepressjournal.in/business/union-bank-of-india-hikes-mclr-by-up-to-10-bps-will-borrowers-face-a-bigger-emi-burden",
-   "en": {
-    "h": "Union Bank of India raises MCLR by up to 0.10%; one-year rate now 9%",
-    "s": "From 21 December, Union Bank lifted its MCLR by 0.10% for overnight to one-year tenures and by 0.05% for one-month, two-year and three-year loans. The one-year MCLR moves from 8.90% to 9.00%, and rates now range from 8% to 9.10%.",
-    "why": "Borrowers with Union Bank loans linked to MCLR will pay a little more interest after their next reset; ask your branch when your reset date falls."
-   },
-   "hi": {
-    "h": "यूनियन बैंक ऑफ़ इंडिया ने MCLR 0.10% तक बढ़ाया; एक साल की दर अब 9%",
-    "s": "21 दिसंबर से यूनियन बैंक ने ओवरनाइट से एक साल तक की अवधि का MCLR 0.10% और एक महीने, दो साल व तीन साल का MCLR 0.05% बढ़ाया। एक साल का MCLR 8.90% से बढ़कर 9.00% हो गया है और दरें अब 8% से 9.10% के बीच हैं।",
-    "why": "MCLR से जुड़े यूनियन बैंक लोन वालों को अगली रीसेट तारीख़ के बाद थोड़ा ज़्यादा ब्याज देना होगा; अपनी ब्रांच से रीसेट तारीख़ पूछ लें।"
    }
   }
  ]
