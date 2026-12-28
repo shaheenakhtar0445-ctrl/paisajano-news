@@ -1,6 +1,21 @@
 {
- "updated": "27 Dec 2026",
+ "updated": "28 Dec 2026",
  "items": [
+  {
+   "d": "27 Dec 2026",
+   "src": "Business Standard / exchange filings",
+   "url": "https://www.business-standard.com/companies/news/axis-bank-reports-cyber-incident-amid-spate-of-attacks-on-indian-lenders-126122700798_1.html",
+   "en": {
+    "h": "Axis Bank reports a cyber incident; Saraswat Bank pauses online banking",
+    "s": "Axis Bank told the stock exchanges on Sunday that it detected a cyber security incident, but says all its services, including digital banking and payments, are running normally while it investigates. Saraswat Co-operative Bank has temporarily shut its mobile banking, internet banking and website as a precaution and says no customer account was affected.",
+    "why": "Check your statement if you bank with either lender, never share OTPs or PINs with anyone claiming to fix the problem, and report any unknown debit to your bank and 1930 at once."
+   },
+   "hi": {
+    "h": "एक्सिस बैंक में साइबर घटना; सारस्वत बैंक ने ऑनलाइन बैंकिंग रोकी",
+    "s": "एक्सिस बैंक ने रविवार को स्टॉक एक्सचेंज को बताया कि उसके यहाँ एक साइबर सुरक्षा घटना पकड़ी गई है, लेकिन जाँच के दौरान डिजिटल बैंकिंग और भुगतान समेत सभी सेवाएँ सामान्य चल रही हैं। सारस्वत को-ऑपरेटिव बैंक ने एहतियात के तौर पर मोबाइल बैंकिंग, इंटरनेट बैंकिंग और वेबसाइट अस्थायी रूप से बंद कर दी है और कहा है कि किसी ग्राहक का खाता प्रभावित नहीं हुआ।",
+    "why": "अगर आपका खाता इनमें से किसी बैंक में है तो स्टेटमेंट जाँचें, समस्या ठीक करने का दावा करने वाले किसी को OTP या PIN न बताएँ, और कोई अनजान कटौती दिखे तो तुरंत बैंक और 1930 पर शिकायत करें।"
+   }
+  },
   {
    "d": "26 Dec 2026",
    "src": "Business Today / bank notices",
@@ -14,21 +29,6 @@
     "h": "जनवरी से कई बैंक छोटे ऑनलाइन लेन-देन पर SMS अलर्ट बंद करेंगे",
     "s": "HDFC बैंक, कोटक महिंद्रा बैंक और एयरटेल पेमेंट्स बैंक 1 जनवरी से 500 रुपये या उससे कम के इलेक्ट्रॉनिक लेन-देन पर SMS भेजना बंद करेंगे, उसके बाद ICICI (7 जनवरी), एक्सिस (15 जनवरी) और UCO (16 जनवरी) भी ऐसा करेंगे; केनरा बैंक 500 रुपये से ज़्यादा जमा और 200 रुपये से ज़्यादा निकासी पर ही SMS भेजेगा। ईमेल अलर्ट हर लेन-देन पर मिलते रहेंगे, और बैंक ऑफ़ इंडिया ने पुरानी सीरीज़ की चेक बुक 1 जनवरी से पहले बदलवाने को कहा है।",
     "why": "अभी अपने बैंक में ईमेल ID दर्ज या अपडेट कराएँ, ताकि हर छोटे UPI या कार्ड भुगतान की जानकारी मिलती रहे और धोखाधड़ी जल्दी पकड़ में आए।"
-   }
-  },
-  {
-   "d": "25 Dec 2026",
-   "src": "Sunday Guardian / RBI holiday list",
-   "url": "https://sundayguardianlive.com/business/bank-holiday-today-are-banks-open-or-closed-on-december-25-for-christmas-2026-check-rbi-update-three-consecutive-day-bank-closure-atm-upi-online-banking-services-state-wise-holiday-list-340600/",
-   "en": {
-    "h": "Bank branches shut till Sunday; they reopen on Monday, 28 December",
-    "s": "Banks closed for Christmas on 25 December and stay shut on 26 December (fourth Saturday) and 27 December (Sunday). UPI, mobile and net banking, NEFT and RTGS keep working, and ATMs stay open, but cheques may take longer to clear.",
-    "why": "Use UPI or net banking for urgent payments this weekend and plan any branch work or cheque deposit for Monday or later."
-   },
-   "hi": {
-    "h": "बैंक शाखाएँ रविवार तक बंद; सोमवार, 28 दिसंबर को खुलेंगी",
-    "s": "25 दिसंबर को क्रिसमस की छुट्टी के बाद 26 दिसंबर (चौथा शनिवार) और 27 दिसंबर (रविवार) को भी बैंक बंद हैं। UPI, मोबाइल और नेट बैंकिंग, NEFT और RTGS चालू रहेंगे और ATM भी खुले रहेंगे, लेकिन चेक क्लियर होने में देर लग सकती है।",
-    "why": "इस वीकेंड ज़रूरी भुगतान के लिए UPI या नेट बैंकिंग इस्तेमाल करें और ब्रांच का काम या चेक जमा करना सोमवार या उसके बाद रखें।"
    }
   },
   {
