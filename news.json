@@ -1,6 +1,21 @@
 {
- "updated": "28 Dec 2026",
+ "updated": "29 Dec 2026",
  "items": [
+  {
+   "d": "28 Dec 2026",
+   "src": "RBI Trend and Progress report / Business Standard",
+   "url": "https://www.business-standard.com/industry/banking/bank-branches-digital-banking-units-expand-as-atm-network-shrinks-rbi-126122801223_1.html",
+   "en": {
+    "h": "RBI report: more bank branches but fewer ATMs; banks now lead in gold loans",
+    "s": "RBI's Trend and Progress of Banking report shows bank branches rose to about 1.69 lakh by March 2026, but total ATMs fell to 2,47,082 from 2,51,057 as private banks cut off-site machines. Banks' gold loans more than doubled to Rs 4.61 lakh crore, giving them 55.6% of the gold loan market, and bad loans fell to 1.5% by September.",
+    "why": "Your nearest ATM may disappear, so keep UPI or your bank's app ready; if you need a gold loan, compare bank rates with NBFC offers before signing."
+   },
+   "hi": {
+    "h": "RBI रिपोर्ट: बैंक शाखाएँ बढ़ीं पर ATM घटे; गोल्ड लोन में बैंक आगे",
+    "s": "RBI की ट्रेंड एंड प्रोग्रेस ऑफ़ बैंकिंग रिपोर्ट के मुताबिक़ मार्च 2026 तक बैंक शाखाएँ बढ़कर लगभग 1.69 लाख हो गईं, लेकिन कुल ATM 2,51,057 से घटकर 2,47,082 रह गए, क्योंकि प्राइवेट बैंकों ने बाहर लगी मशीनें कम कीं। बैंकों के गोल्ड लोन दोगुने से ज़्यादा बढ़कर 4.61 लाख करोड़ रुपये हो गए और बाज़ार में उनका हिस्सा 55.6% हो गया, जबकि सितंबर तक बैंकों के डूबे क़र्ज़ घटकर 1.5% रह गए।",
+    "why": "आपके पास का ATM बंद हो सकता है, इसलिए UPI या बैंक का ऐप तैयार रखें; गोल्ड लोन लेना हो तो साइन करने से पहले बैंक और NBFC की दरें मिलाकर देखें।"
+   }
+  },
   {
    "d": "27 Dec 2026",
    "src": "Business Standard / exchange filings",
@@ -48,31 +63,16 @@
   },
   {
    "d": "24 Dec 2026",
-   "src": "RBI Bulletin / News Karnataka",
-   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64254",
-   "en": {
-    "h": "RBI study: failed refunds and slow loan closures top customer complaints",
-    "s": "An RBI Bulletin study of about 1.08 lakh Ombudsman complaints decided in customers' favour in 2025-26 found five repeat problems made up almost a third of them. These were merchant refunds, recovery calls after a loan was repaid, delays in closing loans and returning documents, failed digital payments not reversed, and closed loans still showing as active in credit reports.",
-    "why": "After repaying a loan, get a closure letter and your documents back and check your credit report a month later; if the bank does not fix a problem, you can complain to the RBI Ombudsman for free."
-   },
-   "hi": {
-    "h": "RBI अध्ययन: रिफ़ंड न मिलना और लोन बंद होने में देरी सबसे आम शिकायतें",
-    "s": "RBI बुलेटिन के एक अध्ययन में 2025-26 में ग्राहकों के पक्ष में निपटी लगभग 1.08 लाख लोकपाल शिकायतों को देखा गया, जिनमें से क़रीब एक तिहाई पाँच बार-बार होने वाली समस्याओं से जुड़ी थीं। इनमें मर्चेंट रिफ़ंड, लोन चुकाने के बाद भी वसूली, लोन बंद करने और दस्तावेज़ लौटाने में देरी, फ़ेल डिजिटल भुगतान का पैसा न लौटना और बंद लोन का क्रेडिट रिपोर्ट में चालू दिखना शामिल है।",
-    "why": "लोन चुकाने के बाद क्लोज़र लेटर और दस्तावेज़ ज़रूर लें और महीने भर बाद क्रेडिट रिपोर्ट जाँचें; बैंक गड़बड़ी ठीक न करे तो RBI लोकपाल के पास मुफ़्त में शिकायत कर सकते हैं।"
-   }
-  },
-  {
-   "d": "24 Dec 2026",
-   "src": "Bank of India filing / ANI / Daily Pioneer",
+   "src": "Bank of India filing / ANI / TechBag",
    "url": "https://dailypioneer.com/technology/bank-of-india-halts-digital-fund-transfers-after-suspected-customer-credential-breach",
    "en": {
     "h": "Bank of India pauses online fund transfers after a suspected cyber breach",
-    "s": "Bank of India has stopped fund transfers and the adding of new beneficiaries on its retail internet banking, mobile banking and corporate internet banking as a precaution. It suspects login details of a few customers were compromised and says a detailed check is under way.",
+    "s": "Since 24 December, Bank of India has stopped fund transfers and the adding of new beneficiaries on its retail and corporate internet banking and mobile banking, after it suspected that login details of a few customers were compromised. As of 28 December evening the bank had announced no restart date.",
     "why": "If you bank with Bank of India, use other channels for urgent payments for now, check your recent transactions and change your passwords once services return."
    },
    "hi": {
     "h": "संदिग्ध साइबर सेंधमारी के बाद बैंक ऑफ़ इंडिया ने ऑनलाइन फ़ंड ट्रांसफ़र रोके",
-    "s": "बैंक ऑफ़ इंडिया ने एहतियात के तौर पर रिटेल इंटरनेट बैंकिंग, मोबाइल बैंकिंग और कॉर्पोरेट इंटरनेट बैंकिंग पर फ़ंड ट्रांसफ़र और नए लाभार्थी जोड़ने की सुविधा बंद कर दी है। बैंक को शक है कि कुछ ग्राहकों की लॉगिन जानकारी लीक हुई है और पूरी जाँच चल रही है।",
+    "s": "बैंक ऑफ़ इंडिया ने 24 दिसंबर से रिटेल और कॉर्पोरेट इंटरनेट बैंकिंग और मोबाइल बैंकिंग पर फ़ंड ट्रांसफ़र और नए लाभार्थी जोड़ना बंद कर रखा है, क्योंकि उसे कुछ ग्राहकों की लॉगिन जानकारी लीक होने का शक है। 28 दिसंबर की शाम तक बैंक ने सेवा दोबारा शुरू होने की कोई तारीख़ नहीं बताई थी।",
     "why": "अगर आपका खाता बैंक ऑफ़ इंडिया में है, तो ज़रूरी भुगतान के लिए फ़िलहाल दूसरा तरीक़ा अपनाएँ, हाल के लेन-देन जाँचें और सेवा शुरू होने पर पासवर्ड बदल लें।"
    }
   },
