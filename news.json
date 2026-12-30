@@ -1,6 +1,21 @@
 {
- "updated": "29 Dec 2026",
+ "updated": "30 Dec 2026",
  "items": [
+  {
+   "d": "29 Dec 2026",
+   "src": "Finance Ministry (DFS) / PTI / Angel One",
+   "url": "https://www.angelone.in/news/economy/finance-ministry-asks-psbs-to-strengthen-cybersecurity-preparedness-after-recent-banking-incidents",
+   "en": {
+    "h": "Finance Ministry tells PSU banks to tighten cyber security after a string of attacks",
+    "s": "Meeting public sector bank heads, Financial Services Secretary Sanjay Lohiya asked them to test their cyber readiness, follow government and RBI security advice, and treat customer data protection as a primary duty. About a dozen financial firms have reported cyber incidents this month, the latest being Bandhan Bank on 28 December, and Bank of India's online transfer pause was still on that day.",
+    "why": "Keep SMS or email alerts on, check your account often, and treat any call or message about a bank 'security problem' asking for OTP, PIN or app downloads as fraud."
+   },
+   "hi": {
+    "h": "लगातार साइबर हमलों के बाद वित्त मंत्रालय ने सरकारी बैंकों से सुरक्षा कड़ी करने को कहा",
+    "s": "सरकारी बैंकों के प्रमुखों से मिलकर वित्तीय सेवा सचिव संजय लोहिया ने उन्हें साइबर तैयारी जाँचने, सरकार और RBI की सुरक्षा सलाह मानने और ग्राहकों के डेटा की सुरक्षा को पहली ज़िम्मेदारी मानने को कहा। इस महीने लगभग एक दर्जन वित्तीय कंपनियों ने साइबर घटनाएँ बताई हैं, ताज़ा मामला 28 दिसंबर को बंधन बैंक का है, और उस दिन तक बैंक ऑफ़ इंडिया में ऑनलाइन ट्रांसफ़र पर रोक जारी थी।",
+    "why": "SMS या ईमेल अलर्ट चालू रखें, खाता बार-बार जाँचें, और बैंक की 'सुरक्षा समस्या' के नाम पर OTP, PIN या कोई ऐप डाउनलोड करने को कहने वाली हर कॉल या मैसेज को धोखा समझें।"
+   }
+  },
   {
    "d": "28 Dec 2026",
    "src": "RBI Trend and Progress report / Business Standard",
@@ -59,21 +74,6 @@
     "h": "RBI: फ़ेल UPI या ATM का पैसा देर से लौटा तो बैंक को रोज़ 100 रुपये देने होंगे",
     "s": "24 दिसंबर से लागू RBI के नए ग्राहक सुरक्षा निर्देशों के तहत फ़ेल UPI ट्रांसफ़र का कटा पैसा अगले दिन तक, और फ़ेल मर्चेंट भुगतान या ATM से नकद न निकलने पर पाँच दिन के अंदर लौटाना होगा। समय सीमा चूकने पर बैंक को देरी के हर दिन के लिए 100 रुपये ख़ुद खाते में डालने होंगे, ग्राहक को शिकायत नहीं करनी पड़ेगी।",
     "why": "पैसा कट जाए पर भुगतान फ़ेल हो तो तारीख़ नोट करें; रिफ़ंड देर से आए तो आपको रोज़ 100 रुपये मिलने चाहिए, और बैंक न दे तो RBI लोकपाल से शिकायत कर सकते हैं।"
-   }
-  },
-  {
-   "d": "24 Dec 2026",
-   "src": "Bank of India filing / ANI / TechBag",
-   "url": "https://dailypioneer.com/technology/bank-of-india-halts-digital-fund-transfers-after-suspected-customer-credential-breach",
-   "en": {
-    "h": "Bank of India pauses online fund transfers after a suspected cyber breach",
-    "s": "Since 24 December, Bank of India has stopped fund transfers and the adding of new beneficiaries on its retail and corporate internet banking and mobile banking, after it suspected that login details of a few customers were compromised. As of 28 December evening the bank had announced no restart date.",
-    "why": "If you bank with Bank of India, use other channels for urgent payments for now, check your recent transactions and change your passwords once services return."
-   },
-   "hi": {
-    "h": "संदिग्ध साइबर सेंधमारी के बाद बैंक ऑफ़ इंडिया ने ऑनलाइन फ़ंड ट्रांसफ़र रोके",
-    "s": "बैंक ऑफ़ इंडिया ने 24 दिसंबर से रिटेल और कॉर्पोरेट इंटरनेट बैंकिंग और मोबाइल बैंकिंग पर फ़ंड ट्रांसफ़र और नए लाभार्थी जोड़ना बंद कर रखा है, क्योंकि उसे कुछ ग्राहकों की लॉगिन जानकारी लीक होने का शक है। 28 दिसंबर की शाम तक बैंक ने सेवा दोबारा शुरू होने की कोई तारीख़ नहीं बताई थी।",
-    "why": "अगर आपका खाता बैंक ऑफ़ इंडिया में है, तो ज़रूरी भुगतान के लिए फ़िलहाल दूसरा तरीक़ा अपनाएँ, हाल के लेन-देन जाँचें और सेवा शुरू होने पर पासवर्ड बदल लें।"
    }
   },
   {
