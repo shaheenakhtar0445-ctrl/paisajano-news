@@ -1,6 +1,36 @@
 {
- "updated": "30 Dec 2026",
+ "updated": "31 Dec 2026",
  "items": [
+  {
+   "d": "30 Dec 2026",
+   "src": "RBI Financial Stability Report / Business Upturn",
+   "url": "https://businessupturn.com/finance/rbi-sees-indias-financial-system-resilient-but-warns-of-ai-linked-risks-cyber-threats-and-global-debt/",
+   "en": {
+    "h": "RBI stability report: banks strong, but cyber attacks and unsecured loans need watching",
+    "s": "RBI's December Financial Stability Report says banks can withstand severe stress, with bad loans projected at about 1.6% by March 2028, but flags cyber attacks, AI-linked risks and early stress in unsecured consumer and gold loans. Separately, the Finance Ministry told Parliament that RBI-regulated firms reported 384 cyber incidents in 2026 up to 21 December, against 181 in 2025.",
+    "why": "Your bank deposits look safe, but take personal loans and credit card debt carefully and stay alert to online fraud as attacks on banks rise."
+   },
+   "hi": {
+    "h": "RBI स्थिरता रिपोर्ट: बैंक मज़बूत, पर साइबर हमलों और बिना गारंटी वाले लोन पर नज़र ज़रूरी",
+    "s": "RBI की दिसंबर की फ़ाइनेंशियल स्टेबिलिटी रिपोर्ट कहती है कि बैंक गंभीर दबाव भी झेल सकते हैं और मार्च 2028 तक डूबे क़र्ज़ लगभग 1.6% रहने का अनुमान है, लेकिन साइबर हमलों, AI से जुड़े जोखिमों और पर्सनल व गोल्ड लोन में शुरुआती दबाव पर चेताया गया है। अलग से, वित्त मंत्रालय ने संसद को बताया कि RBI के दायरे वाली संस्थाओं में 2026 में 21 दिसंबर तक 384 साइबर घटनाएँ हुईं, जबकि 2025 में 181 हुई थीं।",
+    "why": "बैंक में आपकी जमा सुरक्षित दिखती है, पर पर्सनल लोन और क्रेडिट कार्ड पर सोच-समझकर उधार लें और बढ़ते हमलों के बीच ऑनलाइन धोखाधड़ी से सावधान रहें।"
+   }
+  },
+  {
+   "d": "30 Dec 2026",
+   "src": "Business Standard / RBI holiday list",
+   "url": "https://www.business-standard.com/finance/personal-finance/bank-holidays-in-january-2027-check-dates-cities-full-list-of-closures-126123000933_1.html",
+   "en": {
+    "h": "Bank holidays in January 2027: Republic Day nationwide, many local closures",
+    "s": "Banks across India will be shut on Tuesday, 26 January for Republic Day, while 1 January, Makar Sankranti (14 Jan), Pongal (15 Jan) and Netaji Jayanti (23 Jan) are holidays only in some cities. UPI, IMPS, NEFT and internet banking keep working on all these days.",
+    "why": "Check your state's list before planning a branch visit or cheque deposit in January, and keep EMI and bill payments online so holidays do not cause a delay."
+   },
+   "hi": {
+    "h": "जनवरी 2027 में बैंक छुट्टियाँ: गणतंत्र दिवस पर पूरे देश में, कई जगह स्थानीय छुट्टी",
+    "s": "मंगलवार, 26 जनवरी को गणतंत्र दिवस पर पूरे देश में बैंक बंद रहेंगे, जबकि 1 जनवरी, मकर संक्रांति (14 जनवरी), पोंगल (15 जनवरी) और नेताजी जयंती (23 जनवरी) की छुट्टी सिर्फ़ कुछ शहरों में है। इन सभी दिनों UPI, IMPS, NEFT और इंटरनेट बैंकिंग चालू रहेंगे।",
+    "why": "जनवरी में ब्रांच जाने या चेक जमा करने से पहले अपने राज्य की सूची देख लें, और EMI व बिल का भुगतान ऑनलाइन रखें ताकि छुट्टी से देरी न हो।"
+   }
+  },
   {
    "d": "29 Dec 2026",
    "src": "Finance Ministry (DFS) / PTI / Angel One",
@@ -14,36 +44,6 @@
     "h": "लगातार साइबर हमलों के बाद वित्त मंत्रालय ने सरकारी बैंकों से सुरक्षा कड़ी करने को कहा",
     "s": "सरकारी बैंकों के प्रमुखों से मिलकर वित्तीय सेवा सचिव संजय लोहिया ने उन्हें साइबर तैयारी जाँचने, सरकार और RBI की सुरक्षा सलाह मानने और ग्राहकों के डेटा की सुरक्षा को पहली ज़िम्मेदारी मानने को कहा। इस महीने लगभग एक दर्जन वित्तीय कंपनियों ने साइबर घटनाएँ बताई हैं, ताज़ा मामला 28 दिसंबर को बंधन बैंक का है, और उस दिन तक बैंक ऑफ़ इंडिया में ऑनलाइन ट्रांसफ़र पर रोक जारी थी।",
     "why": "SMS या ईमेल अलर्ट चालू रखें, खाता बार-बार जाँचें, और बैंक की 'सुरक्षा समस्या' के नाम पर OTP, PIN या कोई ऐप डाउनलोड करने को कहने वाली हर कॉल या मैसेज को धोखा समझें।"
-   }
-  },
-  {
-   "d": "28 Dec 2026",
-   "src": "RBI Trend and Progress report / Business Standard",
-   "url": "https://www.business-standard.com/industry/banking/bank-branches-digital-banking-units-expand-as-atm-network-shrinks-rbi-126122801223_1.html",
-   "en": {
-    "h": "RBI report: more bank branches but fewer ATMs; banks now lead in gold loans",
-    "s": "RBI's Trend and Progress of Banking report shows bank branches rose to about 1.69 lakh by March 2026, but total ATMs fell to 2,47,082 from 2,51,057 as private banks cut off-site machines. Banks' gold loans more than doubled to Rs 4.61 lakh crore, giving them 55.6% of the gold loan market, and bad loans fell to 1.5% by September.",
-    "why": "Your nearest ATM may disappear, so keep UPI or your bank's app ready; if you need a gold loan, compare bank rates with NBFC offers before signing."
-   },
-   "hi": {
-    "h": "RBI रिपोर्ट: बैंक शाखाएँ बढ़ीं पर ATM घटे; गोल्ड लोन में बैंक आगे",
-    "s": "RBI की ट्रेंड एंड प्रोग्रेस ऑफ़ बैंकिंग रिपोर्ट के मुताबिक़ मार्च 2026 तक बैंक शाखाएँ बढ़कर लगभग 1.69 लाख हो गईं, लेकिन कुल ATM 2,51,057 से घटकर 2,47,082 रह गए, क्योंकि प्राइवेट बैंकों ने बाहर लगी मशीनें कम कीं। बैंकों के गोल्ड लोन दोगुने से ज़्यादा बढ़कर 4.61 लाख करोड़ रुपये हो गए और बाज़ार में उनका हिस्सा 55.6% हो गया, जबकि सितंबर तक बैंकों के डूबे क़र्ज़ घटकर 1.5% रह गए।",
-    "why": "आपके पास का ATM बंद हो सकता है, इसलिए UPI या बैंक का ऐप तैयार रखें; गोल्ड लोन लेना हो तो साइन करने से पहले बैंक और NBFC की दरें मिलाकर देखें।"
-   }
-  },
-  {
-   "d": "27 Dec 2026",
-   "src": "Business Standard / exchange filings",
-   "url": "https://www.business-standard.com/companies/news/axis-bank-reports-cyber-incident-amid-spate-of-attacks-on-indian-lenders-126122700798_1.html",
-   "en": {
-    "h": "Axis Bank reports a cyber incident; Saraswat Bank pauses online banking",
-    "s": "Axis Bank told the stock exchanges on Sunday that it detected a cyber security incident, but says all its services, including digital banking and payments, are running normally while it investigates. Saraswat Co-operative Bank has temporarily shut its mobile banking, internet banking and website as a precaution and says no customer account was affected.",
-    "why": "Check your statement if you bank with either lender, never share OTPs or PINs with anyone claiming to fix the problem, and report any unknown debit to your bank and 1930 at once."
-   },
-   "hi": {
-    "h": "एक्सिस बैंक में साइबर घटना; सारस्वत बैंक ने ऑनलाइन बैंकिंग रोकी",
-    "s": "एक्सिस बैंक ने रविवार को स्टॉक एक्सचेंज को बताया कि उसके यहाँ एक साइबर सुरक्षा घटना पकड़ी गई है, लेकिन जाँच के दौरान डिजिटल बैंकिंग और भुगतान समेत सभी सेवाएँ सामान्य चल रही हैं। सारस्वत को-ऑपरेटिव बैंक ने एहतियात के तौर पर मोबाइल बैंकिंग, इंटरनेट बैंकिंग और वेबसाइट अस्थायी रूप से बंद कर दी है और कहा है कि किसी ग्राहक का खाता प्रभावित नहीं हुआ।",
-    "why": "अगर आपका खाता इनमें से किसी बैंक में है तो स्टेटमेंट जाँचें, समस्या ठीक करने का दावा करने वाले किसी को OTP या PIN न बताएँ, और कोई अनजान कटौती दिखे तो तुरंत बैंक और 1930 पर शिकायत करें।"
    }
   },
   {
