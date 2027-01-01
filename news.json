@@ -1,6 +1,36 @@
 {
- "updated": "31 Dec 2026",
+ "updated": "1 Jan 2027",
  "items": [
+  {
+   "d": "31 Dec 2026",
+   "src": "Ministry of Finance / Business Today",
+   "url": "https://www.businesstoday.in/personal-finance/story/ppf-at-7-1-scss-and-sukanya-samriddhi-at-8-2-govt-keeps-small-savings-rates-unchanged-for-q4-576697-2026-12-31",
+   "en": {
+    "h": "PPF, Sukanya, SCSS rates unchanged for January-March 2027",
+    "s": "The Finance Ministry has kept interest rates on all small savings schemes the same for 1 January to 31 March 2027: PPF 7.1%, Sukanya Samriddhi and SCSS 8.2%, NSC 7.7%, KVP 7.5% and Monthly Income Scheme 7.4%. Post office time deposits stay at 6.9% to 7.5% and the 5-year RD at 6.7%.",
+    "why": "With several banks now offering over 7% on FDs after the repo hike, compare both before locking money, though PPF and Sukanya still give tax benefits that FDs do not."
+   },
+   "hi": {
+    "h": "जनवरी-मार्च 2027 के लिए PPF, सुकन्या, SCSS की ब्याज दरें नहीं बदलीं",
+    "s": "वित्त मंत्रालय ने 1 जनवरी से 31 मार्च 2027 तक सभी छोटी बचत योजनाओं की ब्याज दरें पहले जैसी रखी हैं: PPF 7.1%, सुकन्या समृद्धि और SCSS 8.2%, NSC 7.7%, KVP 7.5% और मंथली इनकम स्कीम 7.4%। पोस्ट ऑफ़िस टाइम डिपॉज़िट 6.9% से 7.5% और 5 साल का RD 6.7% पर बना रहेगा।",
+    "why": "रेपो बढ़ने के बाद कई बैंक FD पर 7% से ज़्यादा दे रहे हैं, इसलिए पैसा लगाने से पहले दोनों की तुलना करें, हालाँकि PPF और सुकन्या में टैक्स छूट मिलती है जो FD में नहीं मिलती।"
+   }
+  },
+  {
+   "d": "31 Dec 2026",
+   "src": "Business Standard / Bank of India advisory",
+   "url": "https://www.business-standard.com/finance/personal-finance/bank-of-india-cheque-books-old-leaves-without-code-invalid-from-jan-1-126123100639_1.html",
+   "en": {
+    "h": "Bank of India stops accepting old cheque leaves without new code from 1 January",
+    "s": "Bank of India will not accept old-series cheque leaves that lack the alphanumeric code printed below the date field from 1 January 2027, and has asked affected customers to get new cheque books. This applies only to Bank of India; RBI has said it is not changing CTS cheque rules, so viral messages saying all cheque books are invalid are misleading.",
+    "why": "If you bank with Bank of India, check your cheque book today and ask the branch for a new one; do not hand out old-series cheques for future payments."
+   },
+   "hi": {
+    "h": "बैंक ऑफ़ इंडिया 1 जनवरी से बिना नए कोड वाले पुराने चेक नहीं लेगा",
+    "s": "बैंक ऑफ़ इंडिया 1 जनवरी 2027 से पुरानी सीरीज़ के वे चेक नहीं लेगा जिन पर तारीख़ वाली जगह के नीचे अल्फ़ान्यूमेरिक कोड नहीं छपा है, और उसने ऐसे ग्राहकों से नई चेक बुक लेने को कहा है। यह नियम सिर्फ़ बैंक ऑफ़ इंडिया का है; RBI ने कहा है कि वह CTS चेक के नियम नहीं बदल रहा, इसलिए सभी चेक बुक बेकार होने वाले वायरल मैसेज गुमराह करने वाले हैं।",
+    "why": "अगर आपका खाता बैंक ऑफ़ इंडिया में है तो आज ही चेक बुक जाँचें और ब्रांच से नई लें; आगे के भुगतान के लिए पुरानी सीरीज़ का चेक न दें।"
+   }
+  },
   {
    "d": "30 Dec 2026",
    "src": "RBI Financial Stability Report / Business Upturn",
@@ -32,21 +62,6 @@
    }
   },
   {
-   "d": "29 Dec 2026",
-   "src": "Finance Ministry (DFS) / PTI / Angel One",
-   "url": "https://www.angelone.in/news/economy/finance-ministry-asks-psbs-to-strengthen-cybersecurity-preparedness-after-recent-banking-incidents",
-   "en": {
-    "h": "Finance Ministry tells PSU banks to tighten cyber security after a string of attacks",
-    "s": "Meeting public sector bank heads, Financial Services Secretary Sanjay Lohiya asked them to test their cyber readiness, follow government and RBI security advice, and treat customer data protection as a primary duty. About a dozen financial firms have reported cyber incidents this month, the latest being Bandhan Bank on 28 December, and Bank of India's online transfer pause was still on that day.",
-    "why": "Keep SMS or email alerts on, check your account often, and treat any call or message about a bank 'security problem' asking for OTP, PIN or app downloads as fraud."
-   },
-   "hi": {
-    "h": "लगातार साइबर हमलों के बाद वित्त मंत्रालय ने सरकारी बैंकों से सुरक्षा कड़ी करने को कहा",
-    "s": "सरकारी बैंकों के प्रमुखों से मिलकर वित्तीय सेवा सचिव संजय लोहिया ने उन्हें साइबर तैयारी जाँचने, सरकार और RBI की सुरक्षा सलाह मानने और ग्राहकों के डेटा की सुरक्षा को पहली ज़िम्मेदारी मानने को कहा। इस महीने लगभग एक दर्जन वित्तीय कंपनियों ने साइबर घटनाएँ बताई हैं, ताज़ा मामला 28 दिसंबर को बंधन बैंक का है, और उस दिन तक बैंक ऑफ़ इंडिया में ऑनलाइन ट्रांसफ़र पर रोक जारी थी।",
-    "why": "SMS या ईमेल अलर्ट चालू रखें, खाता बार-बार जाँचें, और बैंक की 'सुरक्षा समस्या' के नाम पर OTP, PIN या कोई ऐप डाउनलोड करने को कहने वाली हर कॉल या मैसेज को धोखा समझें।"
-   }
-  },
-  {
    "d": "26 Dec 2026",
    "src": "Business Today / bank notices",
    "url": "https://www.businesstoday.in/industry/banks/story/banking-changes-from-january-2027-canara-bank-hdfc-bank-axis-bank-others-announce-sms-alerts-rules-bank-of-india-to-retire-old-cheque-books-575704-2026-12-26",
@@ -59,21 +74,6 @@
     "h": "जनवरी से कई बैंक छोटे ऑनलाइन लेन-देन पर SMS अलर्ट बंद करेंगे",
     "s": "HDFC बैंक, कोटक महिंद्रा बैंक और एयरटेल पेमेंट्स बैंक 1 जनवरी से 500 रुपये या उससे कम के इलेक्ट्रॉनिक लेन-देन पर SMS भेजना बंद करेंगे, उसके बाद ICICI (7 जनवरी), एक्सिस (15 जनवरी) और UCO (16 जनवरी) भी ऐसा करेंगे; केनरा बैंक 500 रुपये से ज़्यादा जमा और 200 रुपये से ज़्यादा निकासी पर ही SMS भेजेगा। ईमेल अलर्ट हर लेन-देन पर मिलते रहेंगे, और बैंक ऑफ़ इंडिया ने पुरानी सीरीज़ की चेक बुक 1 जनवरी से पहले बदलवाने को कहा है।",
     "why": "अभी अपने बैंक में ईमेल ID दर्ज या अपडेट कराएँ, ताकि हर छोटे UPI या कार्ड भुगतान की जानकारी मिलती रहे और धोखाधड़ी जल्दी पकड़ में आए।"
-   }
-  },
-  {
-   "d": "24 Dec 2026",
-   "src": "RBI / The Federal / CAclubindia",
-   "url": "https://thefederal.com/category/business/upi-payments-rbi-new-rules-267486",
-   "en": {
-    "h": "RBI: banks must pay Rs 100 a day if a failed UPI or ATM refund is late",
-    "s": "Under new RBI customer-protection directions in force from 24 December, money debited for a failed UPI transfer must come back by the next day, and for a failed merchant payment or an ATM that gives no cash within five days. If the bank misses the deadline, it must credit Rs 100 for each day of delay on its own, without the customer having to complain.",
-    "why": "If money is deducted but a payment fails, note the date; if the refund is late, you are owed Rs 100 a day and can escalate to the RBI Ombudsman if the bank does not pay."
-   },
-   "hi": {
-    "h": "RBI: फ़ेल UPI या ATM का पैसा देर से लौटा तो बैंक को रोज़ 100 रुपये देने होंगे",
-    "s": "24 दिसंबर से लागू RBI के नए ग्राहक सुरक्षा निर्देशों के तहत फ़ेल UPI ट्रांसफ़र का कटा पैसा अगले दिन तक, और फ़ेल मर्चेंट भुगतान या ATM से नकद न निकलने पर पाँच दिन के अंदर लौटाना होगा। समय सीमा चूकने पर बैंक को देरी के हर दिन के लिए 100 रुपये ख़ुद खाते में डालने होंगे, ग्राहक को शिकायत नहीं करनी पड़ेगी।",
-    "why": "पैसा कट जाए पर भुगतान फ़ेल हो तो तारीख़ नोट करें; रिफ़ंड देर से आए तो आपको रोज़ 100 रुपये मिलने चाहिए, और बैंक न दे तो RBI लोकपाल से शिकायत कर सकते हैं।"
    }
   },
   {
