@@ -1,6 +1,21 @@
 {
- "updated": "1 Jan 2027",
+ "updated": "2 Jan 2027",
  "items": [
+  {
+   "d": "1 Jan 2027",
+   "src": "RBI rules / Upstox / Free Press Journal",
+   "url": "https://upstox.com/news/personal-finance/financial-regulations/new-rbi-rules-from-today-january-1-2027-4-key-changes-bank-customers-and-borrowers-should-know/article-205934/",
+   "en": {
+    "h": "New RBI rules from 1 Jan: no harassment by loan recovery agents, no forced insurance",
+    "s": "From 1 January, recovery agents of banks and NBFCs must be certified and carry authorisation, and cannot threaten or abuse borrowers, call their friends or colleagues, or shame them on social media. Lenders also cannot make buying insurance a condition for a loan or account, pre-ticked consent boxes are barred, and mis-sold policies must be refunded in full with compensation.",
+    "why": "If a recovery agent harasses you or a bank pushes insurance with your loan, refuse, note the details and complain to the bank and then the RBI Ombudsman."
+   },
+   "hi": {
+    "h": "1 जनवरी से RBI के नए नियम: लोन वसूली में धमकी नहीं, ज़बरदस्ती बीमा नहीं",
+    "s": "1 जनवरी से बैंकों और NBFC के वसूली एजेंट प्रमाणित होने चाहिए और उनके पास अधिकार पत्र होना चाहिए, और वे कर्ज़दार को धमका या गाली नहीं दे सकते, उसके दोस्तों या सहकर्मियों को फ़ोन नहीं कर सकते, न ही सोशल मीडिया पर बदनाम कर सकते हैं। लोन या खाते के लिए बीमा ख़रीदना शर्त नहीं बनाया जा सकता, पहले से टिक किए सहमति बॉक्स पर रोक है, और ग़लत तरीक़े से बेची गई पॉलिसी का पूरा पैसा मुआवज़े के साथ लौटाना होगा।",
+    "why": "अगर वसूली एजेंट परेशान करे या बैंक लोन के साथ बीमा थोपे, तो मना करें, पूरी जानकारी नोट करें और पहले बैंक, फिर RBI लोकपाल से शिकायत करें।"
+   }
+  },
   {
    "d": "31 Dec 2026",
    "src": "Ministry of Finance / Business Today",
@@ -29,21 +44,6 @@
     "h": "बैंक ऑफ़ इंडिया 1 जनवरी से बिना नए कोड वाले पुराने चेक नहीं लेगा",
     "s": "बैंक ऑफ़ इंडिया 1 जनवरी 2027 से पुरानी सीरीज़ के वे चेक नहीं लेगा जिन पर तारीख़ वाली जगह के नीचे अल्फ़ान्यूमेरिक कोड नहीं छपा है, और उसने ऐसे ग्राहकों से नई चेक बुक लेने को कहा है। यह नियम सिर्फ़ बैंक ऑफ़ इंडिया का है; RBI ने कहा है कि वह CTS चेक के नियम नहीं बदल रहा, इसलिए सभी चेक बुक बेकार होने वाले वायरल मैसेज गुमराह करने वाले हैं।",
     "why": "अगर आपका खाता बैंक ऑफ़ इंडिया में है तो आज ही चेक बुक जाँचें और ब्रांच से नई लें; आगे के भुगतान के लिए पुरानी सीरीज़ का चेक न दें।"
-   }
-  },
-  {
-   "d": "30 Dec 2026",
-   "src": "RBI Financial Stability Report / Business Upturn",
-   "url": "https://businessupturn.com/finance/rbi-sees-indias-financial-system-resilient-but-warns-of-ai-linked-risks-cyber-threats-and-global-debt/",
-   "en": {
-    "h": "RBI stability report: banks strong, but cyber attacks and unsecured loans need watching",
-    "s": "RBI's December Financial Stability Report says banks can withstand severe stress, with bad loans projected at about 1.6% by March 2028, but flags cyber attacks, AI-linked risks and early stress in unsecured consumer and gold loans. Separately, the Finance Ministry told Parliament that RBI-regulated firms reported 384 cyber incidents in 2026 up to 21 December, against 181 in 2025.",
-    "why": "Your bank deposits look safe, but take personal loans and credit card debt carefully and stay alert to online fraud as attacks on banks rise."
-   },
-   "hi": {
-    "h": "RBI स्थिरता रिपोर्ट: बैंक मज़बूत, पर साइबर हमलों और बिना गारंटी वाले लोन पर नज़र ज़रूरी",
-    "s": "RBI की दिसंबर की फ़ाइनेंशियल स्टेबिलिटी रिपोर्ट कहती है कि बैंक गंभीर दबाव भी झेल सकते हैं और मार्च 2028 तक डूबे क़र्ज़ लगभग 1.6% रहने का अनुमान है, लेकिन साइबर हमलों, AI से जुड़े जोखिमों और पर्सनल व गोल्ड लोन में शुरुआती दबाव पर चेताया गया है। अलग से, वित्त मंत्रालय ने संसद को बताया कि RBI के दायरे वाली संस्थाओं में 2026 में 21 दिसंबर तक 384 साइबर घटनाएँ हुईं, जबकि 2025 में 181 हुई थीं।",
-    "why": "बैंक में आपकी जमा सुरक्षित दिखती है, पर पर्सनल लोन और क्रेडिट कार्ड पर सोच-समझकर उधार लें और बढ़ते हमलों के बीच ऑनलाइन धोखाधड़ी से सावधान रहें।"
    }
   },
   {
